@@ -45,8 +45,8 @@ from pathlib import Path
 # aromatics, two genuinely different variations and three tips
 # that each name a mechanism: cold rice for separate grains,
 # sauce around the edges against sogginess, never stirring
-# during the press for the smoke. At 994 characters it fits
-# the 1000-character cap with 6 to spare.
+# during the press for the smoke. At 997 characters it fits
+# the 1000-character cap with 3 to spare.
 #
 # Pairwise final: the pick beat the sambal-matah variant on
 # inventiveness - sambal matah is a fine topping, but it sits
@@ -67,7 +67,7 @@ PICK = (
     "GOLDEN-CRUST FRIED RICE\n"
     "Toss 3 cups (450 g) day-old rice with 2 egg yolks until every grain glistens \u2014 the yolk lacquer.\n"
     "SAUCE: 1 tbsp light soy, 1 tbsp fish sauce, 1 tsp kecap manis, 1 tsp sugar, 1/2 tsp white pepper.\n"
-    "Heat a wok on highest heat until smoking, 1 min. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.\n"
+    "Heat a wok on highest heat until smoking, 1 minute. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.\n"
     "Add rice, spread flat and press; leave untouched 2 minutes for a golden crust. Drizzle sauce around the wok's edges, never on the rice, to caramelise; toss hard 1 minute.\n"
     "Push rice aside; scramble the 2 egg whites 30 seconds, fold in. Add 100 g peas and 2 spring onions, toss 30 seconds. Finish: 1 tsp chilli crisp, lime.\n"
     "VARIATIONS: (1) swap lap cheong for 150 g prawns, fried 2 minutes; (2) add 1 tbsp chopped kimchi with the peas.\n"
@@ -91,7 +91,7 @@ CONTENDERS = (
     "GOLDEN-CRUST FRIED RICE\n"
     "Toss 3 cups (450 g) day-old rice with 2 egg yolks until every grain glistens \u2014 the yolk lacquer.\n"
     "SAUCE: 1 tbsp light soy, 1 tbsp fish sauce, 1 tsp kecap manis, 1 tsp sugar, 1/2 tsp white pepper.\n"
-    "Heat a wok on highest heat until smoking, 1 min. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.\n"
+    "Heat a wok on highest heat until smoking, 1 minute. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.\n"
     "Add rice, spread flat and press; leave untouched 2 minutes for a golden crust. Drizzle sauce around the wok's edges, never on the rice, to caramelise; toss hard 1 minute.\n"
     "Push rice aside; scramble the 2 egg whites 30 seconds, fold in. Add 100 g peas and 2 spring onions, toss 30 seconds. Finish: 1 tsp chilli crisp, lime.\n"
     "VARIATIONS: (1) swap lap cheong for 150 g prawns, fried 2 minutes; (2) add 1 tbsp chopped kimchi with the peas.\n"
@@ -138,8 +138,8 @@ def gate_ok(text):
     """The bounty gate: 1-1000 UTF-8 characters, not only whitespace.
 
     Length is measured in characters (code points), matching the
-    sealed scorer's UTF-8 text check; the pick is 994 characters
-    and 998 bytes, so it sits inside the gate with 6 characters
+    sealed scorer's UTF-8 text check; the pick is 997 characters
+    and 1001 bytes, so it sits inside the gate with 3 characters
     to spare. The scorer also refuses a text that is only white
     space, so that is refused here too.
     """

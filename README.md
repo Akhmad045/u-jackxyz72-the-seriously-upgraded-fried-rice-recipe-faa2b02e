@@ -11,13 +11,13 @@ A [make.fun](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-ri
 > GOLDEN-CRUST FRIED RICE
 > Toss 3 cups (450 g) day-old rice with 2 egg yolks until every grain glistens — the yolk lacquer.
 > SAUCE: 1 tbsp light soy, 1 tbsp fish sauce, 1 tsp kecap manis, 1 tsp sugar, 1/2 tsp white pepper.
-> Heat a wok on highest heat until smoking, 1 min. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.
+> Heat a wok on highest heat until smoking, 1 minute. Add 2 tbsp oil; fry 150 g sliced lap cheong 2 minutes. Add 4 sliced garlic cloves, 1 tbsp ginger; 30 seconds.
 > Add rice, spread flat and press; leave untouched 2 minutes for a golden crust. Drizzle sauce around the wok's edges, never on the rice, to caramelise; toss hard 1 minute.
 > Push rice aside; scramble the 2 egg whites 30 seconds, fold in. Add 100 g peas and 2 spring onions, toss 30 seconds. Finish: 1 tsp chilli crisp, lime.
 > VARIATIONS: (1) swap lap cheong for 150 g prawns, fried 2 minutes; (2) add 1 tbsp chopped kimchi with the peas.
 > TIPS: (1) Cold day-old rice only — warm rice steams and clumps. (2) Sauce around the edges, never on top, or grains go soggy. (3) Never stir during the press; the crust is the smoke.
 
-994 characters (998 bytes), inside the 1000-character cap. The upgrade is two techniques that change the rice itself — the yolk lacquer and the pressed crust — not a topping, and the sauce goes around the wok's edges to caramelise. Every step carries a time and a heat level, so a first-time cook never has to guess; the tips each name a mechanism (cold rice for separate grains, sauce around the edges against sogginess, never stirring during the press for the smoke).
+997 characters (1001 bytes), inside the 1000-character cap. The upgrade is two techniques that change the rice itself — the yolk lacquer and the pressed crust — not a topping, and the sauce goes around the wok's edges to caramelise. Every step carries a time and a heat level, so a first-time cook never has to guess; the tips each name a mechanism (cold rice for separate grains, sauce around the edges against sogginess, never stirring during the press for the smoke).
 
 ## Run it
 
